@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "An Afternoon at the Opera: Samson et Dalila"
+title: "*Samson et Dalila*"
 date: 2026-12-06
 tags:
   - Aesthetics
