@@ -1,3 +1,12 @@
+---
+layout: post
+title: "The Ailments of the Aesthetician"
+date: 2026-10-25
+tags:
+  - Aesthetics
+  - Literature
+---
+
 In John Steinbeck’s *The Pastures of Heaven*, John Whiteside, in a sudden burst of inspiration while reading Virgil, runs over to his desk and begins writing poetry. After an hour, he reads to his wife, Willa, the verse that we, the readers, are not privileged to hear, and receives this response:
 
 “I guess it isn’t very good.”

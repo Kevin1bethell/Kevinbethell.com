@@ -4,9 +4,7 @@ title: "*Samson et Dalila*"
 date: 2026-12-06
 tags:
   - Aesthetics
-  - Music
-  - Opera
-  - Performance Reflections
+  - Art Reflections
 ---
 
 Yesterday, I had the pleasure of seeing Camille Saint-Saëns's *Samson et Dalila* at my local movie theater, broadcast live from the Metropolitan Opera in 4K. It must be said that I know little to nothing about opera (or anything therein: musicology, theater, or otherwise). Yet, as any good American, I refuse to let my own ignorance stop me from voicing my opinions.

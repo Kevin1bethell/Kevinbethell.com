@@ -5,11 +5,6 @@ date: 2026-12-30
 tags:
   - Philosophy
   - Literature
-  - George Orwell
-  - Freedom
-  - Defiance
-  - Happiness
-  - Ethics
 ---
 
 I am somewhat upset with all of those who, throughout my life, have never thought to put this book into my hands and force me to read it. A few days ago I finished Orwell’s *1984*. I find that some classics are rather self-perpetuating, becoming further entrenched in the literary canon by virtue of their having already occupied a place therein for so long. Consequently, upon finally reading some of these works, I have found them to fall rather flat. Such was certainly not the case with *1984*.
