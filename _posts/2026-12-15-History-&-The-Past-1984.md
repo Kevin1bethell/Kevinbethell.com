@@ -1,3 +1,15 @@
+---
+layout: post
+title: "History & The Past (1984)"
+date: 2026-12-15
+tags:
+  - Philosophy
+  - Historiography
+  - Literature
+  - George Orwell
+  - Historical Truth
+---
+
 I am reading George Orwell's *1984*. While, through years of sustained engagement with Western academic culture, I have learned a fair amount about this work, I am somewhat ashamed to admit that I am only now picking it up for the first time. I am roughly thirty pages in and have already found numerous points of interest that I feel are worth discussing. Most of these urges have been satiated through (admittedly rather one-sided) conversations with my wife—to her great misfortune and vexation, no doubt (although her kindness would never permit her to reveal as much through her reactions, verbal or otherwise). Regardless, in a benevolent act, I will spare her this more lengthy reflection and instead cast it into this pit of Tartarus that is *Marginalia*. I suspect this will be one of many posts on the subject, so I will preemptively label it as the first in a series.
 One passage in particular has already given me pause. Winston reflects upon the Party's manipulation of historical records (the work that he is assigned to do), recalling that Oceania had once been allied with Eurasia, despite the Party's present insistence that Eurasia had always been its enemy. The records have been altered to accommodate the present political reality, and the population is expected to accept the revised account without question. Orwell gives us the Party's maxim in this regard:
 
